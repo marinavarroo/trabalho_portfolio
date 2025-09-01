@@ -1,0 +1,291 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+  margin: 0;
+  /* remove margens padrões */
+  padding: 0;
+  /* remove padding padrão */
+  box-sizing: border-box;
+  /* inclui padding e border no tamanho do elemento */
+  text-decoration: none;
+  /* remove sublinhado de links */
+  outline: none;
+  /* remove contorno de foco padrão */
+  font-weight: 400;
+  /* fonte padrão */
+  font-family: 'Nunito', sans-serif;
+  /* fonte principal */
+}
+
+html,
+body {
+  height: 100%;
+  /* garante altura total */
+  margin: 0;
+}
+
+body {
+  display: flex;
+  /* usa flexbox */
+  flex-direction: column;
+  /* organiza em coluna */
+  background: #f9f9f9;
+  /* fundo da página */
+  color: #222222;
+  /* cor do texto padrão */
+}
+
+main {
+  flex: 1;
+  /* ocupa o restante da tela */
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  /* centraliza conteúdo */
+}
+
+/* TIPOGRAFIA */
+h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+h2 {
+  padding: 1rem;
+  color: #222222;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+h3 {
+  padding: 1rem;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  text-align: justify;
+  padding: 0.5rem 0;
+}
+
+/* FLEXBOX UTILITÁRIO */
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex_start {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CABEÇALHO */
+#header_content {
+  height: 80px;
+  position: sticky;
+  /* fixo no topo */
+  top: 0;
+  width: 100%;
+  justify-content: space-between;
+  padding: 24px;
+  background-color: lightblue;
+  border-bottom: 1px solid rgb(125, 201, 248);
+}
+
+#menu_lista li {
+  display: inline;
+  padding: 1rem;
+}
+
+#menu_lista li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+#menu_lista li a:hover {
+  color: #ec40c1;
+}
+
+/* SEÇÕES PRINCIPAIS */
+#about,
+#formacoes,
+#portfolio,
+#contact {
+  flex-direction: column;
+  margin: 2rem auto;
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARDS (Formações, Projetos, Sobre, Formulário) */
+#sobre_texto,
+.formacao_item,
+.projeto_item,
+#formulario {
+  background-color: #e0f0ff;
+  border-radius: 1rem;
+  padding: 2rem;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* sombra leve */
+  transition: transform 0.3s, box-shadow 0.3s;
+  /* animação ao hover */
+}
+
+#sobre_texto:hover,
+.formacao_item:hover,
+.projeto_item:hover,
+#formulario:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  /* sombra maior ao passar mouse */
+}
+
+/* TEXTO DENTRO DOS CARDS */
+#sobre_texto p,
+.formacao_item p,
+.projeto_item p {
+  font-size: 1.1rem;
+  line-height: 1.8rem;
+  color: #333333;
+  text-align: justify;
+}
+
+.formacao_item h3,
+.projeto_item h3 {
+  color: #222222;
+  font-size: 1.25rem;
+  background-color: lightblue;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+/* CONTEÚDO CENTRAL */
+#conteudo,
+#conteudo_formacoes,
+#conteudo_portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  /* espaçamento entre cards */
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+/* RODAPÉ */
+footer {
+  flex-shrink: 0;
+  /* não encolhe */
+  flex-direction: column;
+  margin: 0;
+  padding: 2rem;
+  color: white;
+  background-color: lightblue;
+  font-weight: bold;
+  text-align: center;
+}
+
+#redes_sociais {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0 0 0;
+}
+
+.social_icon {
+  width: 40px;
+  height: 40px;
+  filter: brightness(0);
+  /* ícones iniciais escuros */
+}
+
+.social_icon:hover {
+  filter: brightness(0) saturate(100%) invert(23%) sepia(91%) saturate(7471%) hue-rotate(315deg) brightness(96%) contrast(93%);
+}
+
+/* FORMULÁRIO */
+#formulario {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: none;
+  background-color: #e0f0ff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  width: 100%;
+  max-width: 800px;
+}
+
+#formulario label {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+#formulario input,
+#formulario textarea {
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+#formulario input:focus,
+#formulario textarea:focus {
+  border: 1px solid #ad1457;
+  /* borda ao focar */
+  box-shadow: 0 0 5px rgba(173, 20, 87, 0.5);
+  /* efeito leve de glow */
+}
+
+#formulario textarea {
+  resize: none;
+  height: 120px;
+}
+
+#formulario span {
+  font-size: 0.8rem;
+  color: red;
+  /* mensagem de erro */
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+#formulario button {
+  background: #ad1457;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 0.75rem;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#formulario button:hover {
+  background: #ec407a;
+  /* cor hover */
+  transform: scale(1.05);
+  /* leve zoom ao passar mouse */
+}
